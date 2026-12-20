@@ -7,6 +7,10 @@
  - 🤖 GitHub Copilot integration: just ask it to perform the data operations you need
  - ⚙️ FlashFill integration: Provide an example to automatically fill all remaining rows in a column
 
+## LangBot用FX EAプロンプト
+
+LangBotでFX取引EAの仕様作成やコード生成を支援するシステムプロンプトを追加しています。設定方法と会話の始め方は[プロンプトの使い方](prompts/README.md)を参照してください。このプロンプト自体はEAや取引機能を実行するソフトウェアではありません。
+
 [Data Wrangler](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.datawrangler) is a data viewing and cleaning tool that is integrated into VS Code and VS Code Jupyter Notebooks. It provides a rich user interface to view and analyze your data, show insightful column statistics and visualizations, and can automatically generate Pandas code as you clean and transform the data if that's your goal.
 
 **Data Exploration**
